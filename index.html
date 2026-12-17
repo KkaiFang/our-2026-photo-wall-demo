@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10242a">
+  <meta name="description" content="属于我们的2026。上传一张照片，把这一年拼成一颗心。">
+  <title>属于我们的 2026 · 一起拼个爱心照片墙</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E♥%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./cinema.css">
+  <script src="./cinema.js" defer></script>
+  <link rel="stylesheet" href="./shuttle.css">
+  <script type="module" src="./shuttle.js"></script>
+  <link rel="stylesheet" href="./fireworks.css">
+  <script src="./fireworks.js" defer></script>
+  <script src="./site-config.js" defer></script>
+  <script src="./local-cache.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="landscape" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M5 13v7h14v-7"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol></svg>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="属于我们的2026首页"><span class="brand-mark">m<span>♥</span></span><span>时光放映室<small>THE MEMORY ROOM</small></span></a>
+    <div class="top-center"><span class="live-dot"></span> 2026 年度记忆 · 正在珍藏</div>
+    <nav class="top-actions"><button class="music-pill" id="musicButton" aria-label="设置背景音乐"><span class="equalizer"><i></i><i></i><i></i><i></i></span><span id="musicTitle">圣诞快乐 <em>· Jingle Bells</em></span><span class="music-state">待播放</span></button><button id="musicSettingsButton" class="text-button music-settings" aria-label="设置网站背景音乐">设置</button><button class="icon-button" id="shareButton" title="邀请朋友加入" aria-label="邀请朋友加入"><svg><use href="#i-share"/></svg></button></nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="pageTitle"><p class="eyebrow"><span></span> EVERY MOMENT, TOGETHER <span></span></p><h1 id="pageTitle">属于我们的 <span>2026</span><i>✧</i></h1><p class="intro-copy">把散落的日常，拼成一整年的喜欢。</p><div class="year-label">告别 2026 <span>——</span> 迎接 2027</div></section>
+    <section class="wall-section" aria-label="互动照片墙">
+      <div class="side-note note-left"><span>致 / 每一个闪闪发光的你</span><i>✧</i></div>
+      <div class="heart-stage" id="heartStage"><div class="heart-glow"></div><div id="photoWall" class="photo-wall"></div><span class="spark spark-one">✧</span><span class="spark spark-two">✦</span><span class="spark spark-three">✧</span></div>
+      <div class="side-note note-right"><i>✧</i><span>有些瞬间，值得永远记得</span></div>
+      <div class="wall-toolbar"><div class="wall-info"><span class="tiny-heart">♥</span><span id="photoCount">正在载入回忆</span><span class="toolbar-divider"></span><span class="sample-label" id="sampleLabel">示例照片 · 等你加入</span></div><div class="view-options"><button id="motionButton" class="text-button" aria-pressed="true"><span class="motion-dot"></span><span>自动放映</span></button><button id="fullscreenButton" class="text-button fullscreen-button" aria-label="全屏观赏"><svg><use href="#i-expand"/></svg></button></div></div>
+    </section>
+    <section class="film-section" aria-label="2026回忆胶片"><div class="film-heading"><span>我们的年度底片</span><span>2026 · A YEAR TO REMEMBER <svg><use href="#i-arrow"/></svg></span></div><div class="film-viewport"><div class="film-strip" id="filmStrip"></div></div></section>
+    <section class="join-section"><div class="join-copy"><span class="handwritten">One year. A thousand little moments.</span><h2>这一年的故事，还差一张你的照片。</h2><p>旅行、相聚、平凡的小事。每一张，都是我们一起走过的 2026。</p></div><div class="join-actions"><button class="upload-button" id="openUpload"><svg><use href="#i-plus"/></svg>添加我的照片<svg class="button-arrow"><use href="#i-arrow"/></svg></button><button class="gallery-button" id="openGallery"><svg><use href="#i-grid"/></svg>看看所有回忆<span id="galleryCount"></span></button></div></section>
+  </main>
+  <footer><span class="author-credit">Authored by <strong>FK @ 蜡笔小新</strong></span><span>愿新的一年，依然有你在场 <i>✧</i></span><span>2026 — 2027</span></footer>
+  <dialog id="uploadDialog" class="panel-dialog"><div class="dialog-heading"><div><p class="eyebrow">ADD YOUR MOMENT</p><h2>让你的回忆，也在这里发光。</h2></div><button class="icon-button" data-close aria-label="关闭上传"><svg><use href="#i-close"/></svg></button></div><form id="uploadForm"><label class="drop-zone" id="dropZone" tabindex="0"><svg><use href="#i-image"/></svg><strong>选择照片，或拖到这里</strong><span>支持一次选择全部照片 · JPG / PNG / WebP · 单张不超过 20 MB</span><input type="file" id="photoInput" accept="image/jpeg,image/png,image/webp" multiple hidden></label><progress id="uploadProgress" aria-label="照片上传进度" style="width:100%;margin-top:16px" max="1" value="0" hidden></progress><div id="uploadPreviews" class="upload-previews"></div><div class="field-row"><label>怎么称呼你<input id="authorInput" maxlength="24" placeholder="一个熟悉的名字" autocomplete="nickname"></label><label>给这一刻一句话<input id="captionInput" maxlength="80" placeholder="比如：有你们在，就是最好的一年"></label></div><p class="form-note">照片会加入共享照片墙，所有访客都能看见。请上传你有权分享的照片。</p><p id="uploadStatus" role="status" class="form-status"></p><button type="submit" class="upload-button submit-upload" id="submitUpload" disabled><svg><use href="#i-plus"/></svg><span>把回忆拼进来</span></button></form></dialog>
+  <dialog id="galleryDialog" class="panel-dialog gallery-dialog"><div class="dialog-heading"><div><p class="eyebrow">THE MOMENTS WE KEEP</p><h2>每一张，都是好时光。<span id="galleryTotal"></span></h2></div><button class="icon-button" data-close aria-label="关闭照片列表"><svg><use href="#i-close"/></svg></button></div><div class="gallery-grid" id="galleryGrid"></div></dialog>
+  <dialog id="photoDialog" class="photo-dialog"><button class="icon-button viewer-close" data-close aria-label="关闭大图"><svg><use href="#i-close"/></svg></button><button id="previousPhoto" class="viewer-arrow previous" aria-label="上一张">‹</button><figure><img id="viewerImage" alt=""><figcaption><div class="viewer-copy"><div id="nameEditable" class="editable-copy" data-tip="双击修改昵称"><span id="viewerName"></span><form id="nameEditor" hidden><input id="viewerNameInput" aria-label="昵称" maxlength="24" required></form></div><div id="captionEditable" class="editable-copy" data-tip="双击修改一句话"><p id="viewerCaption"></p><form id="captionEditor" hidden><textarea id="viewerCaptionInput" aria-label="给这一刻一句话" maxlength="80" rows="2" required></textarea></form></div><span id="metadataEditStatus" role="status"></span></div><div class="photo-actions"><button id="replacePhoto" class="text-button" hidden>上传替换</button><button id="deletePhoto" class="text-button" hidden>删除照片</button><input id="replacementInput" type="file" accept="image/jpeg,image/png,image/webp" aria-label="选择替换照片" hidden><span id="photoActionStatus" role="status"></span></div><span id="viewerIndex"></span></figcaption></figure><button id="nextPhoto" class="viewer-arrow next" aria-label="下一张">›</button></dialog>
+  <dialog id="musicDialog" class="panel-dialog music-dialog"><div class="dialog-heading"><div><p class="eyebrow">THE SOUNDTRACK OF US</p><h2>让回忆，有自己的背景音乐。</h2></div><button class="icon-button" data-close aria-label="关闭音乐设置"><svg><use href="#i-close"/></svg></button></div><div class="record"><div>圣诞快乐<small>Jingle Bells (Calm)</small></div></div><p class="music-description">上传一次，大家一起听。音乐会保存到网站，电脑、手机和其他访客都能点击右上角播放。请上传你有权使用的音频，推荐 MP3。</p><p id="sharedMusicInfo" class="shared-music-info">正在读取网站音乐…</p><label id="musicAdminField" class="music-admin-field" hidden>音乐管理口令<input type="password" id="musicAdminInput" autocomplete="off" placeholder="输入服务器设置的音乐管理口令"></label><label class="upload-button music-file-label"><svg><use href="#i-music"/></svg><span>上传网站背景音乐</span><input type="file" id="musicInput" accept=".mp3,.m4a,.wav,.flac,audio/mpeg,audio/mp4,audio/wav,audio/flac,audio/x-flac" hidden></label><p id="musicUploadStatus" role="status" class="form-status"></p><p class="form-note">MP3 / M4A / WAV / FLAC · 最大 100 MB。访客点击后播放，循环播放。首次上传者可在同一浏览器中更换音乐。FLAC 能否播放取决于浏览器支持，手机兼容优先推荐 MP3。</p></dialog>
+  <audio id="backgroundMusic" loop preload="none"></audio><div class="toast" id="toast" role="status"></div>
+</body>
+</html>
